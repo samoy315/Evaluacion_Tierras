@@ -25,7 +25,7 @@ En esta tercera unidad abordaremos diversos temas como: a) la aplicación de con
 
 <div>
 <p style = 'text-align:center;'>
-<!-- <a style = 'padding-right: 40px;' href="pdf/Unidad2/Clase_teoria_semana_07_Teoria_FAO.pdf" target="_blank" title="Directivas FAO TUT CUT UT"><img src="Imagenes/presentacion2.png" alt="Directivas FAO 1" width="126" height="107"/></a> -->
+<a style = 'padding-right: 40px;' href="pdf/Unidad3/Evaluación_Tierras_en_Áreas_con_Escasa_Información_de_Suelos171226.pdf" target="_blank" title="Escasa informacion de suelos"><img src="Imagenes/presentacion2.png" alt="Escasa informacion" width="126" height="107"/></a>
 <a href="disponible.html" target="_blank" title="Video introductorio Practica 11"><img src="Imagenes/youtube5.png" alt="Introduccion practica 11" width="150" height="107"/></a>
 </p>
 </div>
